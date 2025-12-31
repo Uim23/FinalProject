@@ -1,0 +1,171 @@
+ @import url('https://fonts.googleapis.com/css2?family=Amiri:ital,wght@0,400;0,700;1,400;1,700&family=Cairo:wght@200..1000&family=Cormorant+Unicase:wght@300;400;500;600;700&family=El+Messiri:wght@400..700&family=IBM+Plex+Sans+Arabic:wght@100;200;300;400;500;600;700&family=Lateef:wght@700&family=Lato:wght@700&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Zain:ital,wght@0,200;0,300;0,400;0,700;0,800;0,900;1,300;1,400&display=swap');
+
+*{
+
+    margin:0;
+    padding:0;
+    box-sizing: border-box;
+    scroll-behavior: smooth;
+    font-family: 'Amiri', serif ; /* عشان يتفعل الخط*/
+}
+
+body {
+    background-color: #050402/* لون الخلفية */
+}
+
+header {
+    display: flex;
+    justify-content: space-between; /* عشان اخلي فيه مساحة بين العناصر */
+    align-items: center; /* عشان اخلي العناصر في المنتصف*/
+    margin: 2rem auto; /* 2remبيعطيني مساحه فوق وتحت + auto يمين ويسار */
+    padding: 0 0.5rem;
+    width: 100% ;/*للهيدر كامل*/
+    max-width: 1200px;
+    
+}
+
+.navigation ul{ /* اضفت قبل الاسم نقطة لانه كلاس*/
+        display: flex;
+        list-style-type: none; /*عشان اشيل النقاط*/
+        gap: 2rem; /* عطاني المساحة بين الكلمات*/
+}
+
+
+.navigation a{ /* عشان اشيل الخط واللون  تحتت الكلمة*/
+      text-decoration: none;
+      color:#eee6e0;
+}
+
+.navigation a:hover {  /*اضافه لون على الزر*/
+      color: #fdd868;
+}
+hr{
+    opacity: 30%; /* سمك الخط*/
+}
+
+.Hero {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin: 6rem auto;
+    max-width: 1200px;
+}
+.arrow{
+
+    position: absolute;
+    transform: translateX(43.5rem) translateY(3.5rem);
+    max-width: 100%;
+    
+}
+.heroSub {
+    display: flex;
+    flex-direction: column;
+    gap: 0.5erm;
+    transform: translatex(12.5rem) translateY(3.5rem);
+}
+.name{
+    color: #fdd868;
+    color: #fff;
+    font-size: 3rem;
+}
+.title{
+    color: #fdd868;
+    font-size: 2rem;
+}
+
+.aboutMe{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin: 25rem auto;
+    max-width: 600px;
+    gap: 20rem;
+}
+.textConainr{
+    display: flex;
+    flex-direction: column;
+}
+.textTitl{
+    display: flex;
+    align-items: center;
+    gap: 5px;
+    font-size: 2rem;
+}
+.aboutName{
+    color: #fff;
+}
+.aboutTitle{
+    color: #fdd868;
+}
+.aboutP{
+    text-align: justify;
+    color: #fffbfb;
+    border: 3px dotted #fdd868;
+    padding: 11px;
+    margin: 8px;
+
+
+    
+
+}
+.contactContainer{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: space-around;
+    gap: 2rem;
+    margin: 2rem;
+    max-width: 1200px;
+}
+.contactTitle{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap:5px;
+    margin-bottom: 10px;;
+    font-size: 2rem;
+}
+.Contact{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-right: 5rem;
+    gap: 20rem;
+}
+.Contact h3, .Contact a {
+    color: #fff;
+    text-decoration: none;
+}
+.EmailAndphion{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap:5px;
+    color: #fff;
+    max-width: 100%;
+    
+    
+}
+footer{
+    background-color:#fdd868;
+    text-align: center;
+    color: #f4f2ed;
+    padding: 5px;
+    font-size: 14px;
+    opacity: 0.8;
+}
+button{
+    background-color: #fff;
+    color: #000000;
+    padding: 10px 17px;
+    border: none;
+    border-radius: 20px;
+    font-size: 16px;
+    cursor: pointer;
+
+
+
+}
+@media screen and (max-width: 600px){
+    body{ background-color: green;}
+}
